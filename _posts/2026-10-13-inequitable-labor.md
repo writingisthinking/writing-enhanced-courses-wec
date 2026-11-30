@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Inequitable Labor"
-tags: resources oral history complaint academic bullies
+tags: resources
 ---
 
 ## (In)Equitable Academic Labor: A Manifesto
