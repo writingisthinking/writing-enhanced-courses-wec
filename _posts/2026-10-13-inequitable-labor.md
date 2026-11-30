@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Inequitable Labor"
-tags: resources position-statement
+tags: resources position-statements
 ---
 
 ## (In)Equitable Academic Labor: A Manifesto

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Lorem Ipsum"
-tags: position-statement emails tag4
+tags: position-statements emails tag4
 ---
 
 ## Lorem Ipsum
