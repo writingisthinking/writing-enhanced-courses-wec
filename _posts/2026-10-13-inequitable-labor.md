@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Inequitable Labor"
-tags: resources position-statements pace-university
+tags: resources position-statement pace-university
 ---
 
 ## (In)Equitable Academic Labor: A Manifesto
