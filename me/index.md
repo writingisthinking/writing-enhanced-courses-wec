@@ -1,7 +1,9 @@
 ---
 layout: me
-title: me
+title: About Me
 ---
+
+## About Me
 
 வணக்கம் (vanakkam)! I'm Dr. Vyshali Manivannan (she/her), an Eelam Tamil American chronically ill creative-critical writer, scholar, artist, and designer. I received my Ph.D. in Communication, Information, and Media from Rutgers University and my M.F.A. in Creative Writing – Fiction from Columbia University. I currently serve as Associate Professor in the Department of English, Writing, and Cultural Studies at Pace University – Pleasantville (PLV) &mdash; not to be confused with our toxic counterpart, the Department of English on Pace's NYC campus. I am also technically Director of the Writing-Enhanced Course (WEC) program for the PLV campus, but might as well be considered WEC Director for both campuses, as I'm the only one with relevant credentials, expertise, and experience and am also the only director engaging in any WEC-related work since course releases were removed from the role.
 
