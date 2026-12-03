@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "WEC 12/2026 Newsletter"
+title: "0001 Hello World"
 tags: newsletters
 ---
 
